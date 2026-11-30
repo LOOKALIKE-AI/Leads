@@ -1,26 +1,38 @@
 brand,main_domain,category,sku,Text Only Search,UX Designed,PMI,P.IVA,Score 0-4,Platform,Email,Tel,Priority
-Wendy Trendy s.r.l.,https://www.wendytrendy.com,fashion,72,Y,Y,Y,02287390971,3,Shopify,info@wendytrendy.com,+39 3341197869,HIGH
-Boutique Luisa Trendy,https://luisatrendy.com,fashion,132,Y,Y,N,,2,Shopify,info@luisatrendy.com,+39 338 7029404,LOW
-Trendy Boutique,https://sosotrendy.com,fashion,198,Y,Y,N,,2,Shopify,info@trendytrousseau.com,1613663150,LOW
-Trendy Apparel Shop,https://www.trendyapparelshop.com,fashion,420,Y,Y,N,,3,Shopify,trendyapparelshop@gmail.com,714-869-3406,HIGH
-Multi,https://myfacedr.com,beauty,138,Y,Y,N,,2,Shopify,hello@myfacedr.com,1673261439,LOW
-estrellabijouxlove,https://estrellabijouxlove.myshopify.com,beauty,60,N,Y,N,,1,Shopify,Sabrinaestrella33@gmail.com,3393814490,LOW
-of,https://faceshop.it,beauty,72,Y,Y,N,,2,Shopify,info@faceshop.it,+39 081 19172597,LOW
-Full Party,https://full-party-2026.myshopify.com,beauty,48,Y,Y,N,12345678901,2,Shopify,stamparetutto@gmail.com,+39 328 296 6635,LOW
-Lebeau Perfumery,https://lebeau-perfumery.myshopify.com,beauty,72,Y,Y,N,04507750232,2,Shopify,info@lebeauperfumery.com,1614279303,LOW
-Spedizioni,https://www.londonstore.it,beauty,177,Y,Y,Y,09834181217,3,Shopify,info@londonstore.it,09834181217,HIGH
-Giulio Celandroni Orchidee,https://celandroni.myshopify.com,beauty,180,Y,Y,N,,2,Shopify,info@celaorchidee.it,+39 320 7626546,LOW
-Testoni,https://testoni.com,accessories,192,Y,Y,Y,,3,Shopify,customerservice@testoni.com,08900941-000-02-24,HIGH
-Thread®,https://www.threadwallets.com,accessories,51,N,Y,N,,1,Shopify,contact@threadwallets.com,1613660378,LOW
-Biba's Boutique,https://www.bibas.it,accessories,294,Y,Y,N,10622780012,3,Shopify,bibas@bibas.it,+390121321146,HIGH
-Paperwallet®,https://paperwallet.com,accessories,294,Y,Y,Y,,4,Shopify,support@paperwallet.com,1705927864,HIGH
-Will Leather Goods,https://willleathergoods.com,accessories,1000,Y,Y,Y,18777404134,4,Shopify,info@willleathergoods.com,+1.877.467.0436,HIGH
-END.,https://www.endclothing.com,accessories,24,Y,Y,Y,,3,Shopify,info@endclothing.com,112066392160743,HIGH
-AVIATOR Wallet,https://aviatorwallet.com,accessories,414,N,Y,Y,,3,Shopify,service@aviatorwallet.com,1737827196,HIGH
-Ofishal Leather,https://ofishal.co.nz,accessories,39,N,Y,Y,,2,Shopify,Dallas@ofishal.co.nz,1775645194,LOW
-70mph Crash,https://www.slimfoldwallet.com,accessories,42,N,Y,N,,1,Shopify,,1682989136,LOW
-Officine Creative,https://officinecreative.myshopify.com,accessories,147,N,Y,N,02351200445,1,Shopify,contact@officinecreativeitalia.com,+39 02 5501 3935,LOW
-NABLA,https://nablacosmetics.com,home,246,Y,Y,Y,12267321003,4,Shopify,info@nablacosmetics.com,+390283626903,HIGH
-Cinemuseum,https://cinemuseum.myshopify.com,home,135,Y,Y,Y,,3,Shopify,info@cinemuseum.store,07070678210000008571,HIGH
-Sigma Italia,https://www.sigma-italia.it,home,183,N,Y,Y,08088770154,2,Shopify,ad@tabile..ata,00001727,LOW
-Clara Grassi Shop,https://clara-grassi-shop.myshopify.com,home,48,Y,Y,N,03411470168,2,Shopify,info@claragrassi.com,03411470168,LOW
+Still Clothing — La moda che viaggia con te,https://stillclothing.it,fashion,288,Y,Y,N,02992471207,3,Shopify,info@stillclothing.it,02992471207,HIGH
+NIŪ,https://niu-fashion-store.myshopify.com,fashion,96,N,Y,Y,02209350301,2,Shopify,customercare@niu-fashion.it,+39 0422 78 28 90,LOW
+Comme Toi,https://www.commetoi.it,fashion,306,N,Y,Y,06662470019,3,Shopify,customercare@commetoi.it,+39 011532075,HIGH
+Est clothing World,https://www.estclothing.eu,fashion,108,N,N,N,,0,Shopify,,,LOW
+RELIGION Clothing,https://religionclothing.com,fashion,309,Y,Y,N,,3,Shopify,d@a-carousel-.aria,1646993534,HIGH
+Joana Women's clothing,https://www.joana.clothing,fashion,72,N,Y,N,04683310611,1,Shopify,online@joana.clothing,04683310611,LOW
+Rein Love Clothing,https://reinloveclothing.com,fashion,480,Y,Y,Y,,4,Shopify,hello@reinlove.com,+47%2040%2085%2074%2010,HIGH
+Assembly Label Official Store,https://assemblylabel.com,fashion,447,N,Y,N,,2,Shopify,enquiries@assemblylabel.com,1300 697 363,LOW
+Women’s Fashion,https://whiteandco.store,fashion,774,Y,Y,N,,3,Shopify,.sw@ch--black-large-polka-.label,9569 2064,HIGH
+CLOUD,https://cloud-clothing.co,fashion,648,N,Y,N,,2,Shopify,CLOUD.CSR@garments-group.com,176146437346,LOW
+Beautyzon Skincare e Cosmetica Professionale d'Eccellenza,https://beautyzon.it,beauty,120,Y,Y,Y,01627390998,3,Shopify,info@beautyzon.it,+39 0143 889002,HIGH
+Cosmetici Biologici e Naturali,https://www.lucebeauty.it,beauty,111,Y,Y,N,,2,Shopify,info@lucebeauty.it,+39063236611,LOW
+Rebeya,https://www.rebeyabeauty.com,beauty,87,Y,Y,Y,04158991200,3,Shopify,help@rebeyabeauty.com,04158991200,HIGH
+JPMS Italia,https://jpms-it.myshopify.com,beauty,108,Y,Y,N,14095041001,2,Shopify,tempo-di-asciug@ura-ri.to,14095041001,LOW
+Centro Estetico Polispecialistico Beauty Space Arcore,https://beautyspacearcore.it,beauty,21,Y,Y,N,13287590965,2,Shopify,info@beautyspacearcore.it,13287590965,LOW
+Hair Gallery,https://www.hair-gallery.it,beauty,198,Y,Y,Y,02388740447,3,Shopify,customercare@hair-gallery.it,+39 0734 861081,HIGH
+"Forniture per Parrucchieri, Estetica e Profumeria",https://beautyshopmary.it,beauty,453,Y,Y,Y,15007531005,4,Shopify,beautyshopmary@gmail.com,+39069951415,HIGH
+"Yanabeauté, Hydrafacial® ed Estetica Avanzata",https://yanabeaute.it,beauty,96,Y,Y,Y,12642650969,3,Shopify,yanabeautebrera@gmail.com,09.00-20.30,HIGH
+Audrer,https://audrer.com,beauty,66,N,Y,Y,14969981001,2,Shopify,PHN2ZyB3aWR0aD0iMjEzIiBoZWlnaHQ9IjM2IiB2aWV3Qm94PSIwIDAgMjEzIDM2IiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cGF0aCBkPSJNNzAuMzYwMSAwVjAuNDYwMTQ3SDY5LjM2MjNDNjYuODE2IDAuNDYwMTQ3IDY1LjAxNjcgMC45Njk0MSA2NS4wMTY3IDMuNTIwOVYyMS41NzI2QzY1LjAxNjcgMjguMjAwOCA2Mi4wNjk3IDM2LjAwMjYgNTIuOTI4OCAzNi4wMDI2QzQ1LjEzNzQgMzYuMDAyNiAzOC41NDI4IDMxLjYxODMgMzguNTQyOCAyMS4xMTI1VjMuNTE4MzFDMzguNTQyOCAwLjk2OTQxIDM4LjA5MyAwLjQ1NzU2MSAzNS41NDY3IDAuNDU3NTYxSDM0LjU0ODhWMEg0Ny4zMzk5VjAuNDYwMTQ3SDQ2LjM0MkM0My43OTU3IDAuNDYwMTQ3IDQzLjM0NTkgMC45Njk0MSA0My4zNDU5IDMuNTIwOVYyMS4xMTI1QzQzLjM0NTkgMzEuMjA3MiA0OC44MzkyIDM0LjcyNTYgNTQuMDMyNyAzNC41NzNDNjAuMjI2NiAzNC40MjA1IDY0LjQ3MTMgMjkuMzcxOCA2NC40NzEzIDIxLjU3VjMuNTE4MzFDNjQuNDcxMyAwLjk2OTQxIDYyLjY3MjEgMC40NTc1NjEgNjAuMTI1NyAwLjQ1NzU2MUg1OS4xMjc5VjBINzAuMzY1M0g3MC4zNjAxWiIgZmlsbD0iIzc5MjQyRiIvPgo8cGF0aCBkPSJNMTczLjIxMyAyNS41OTc2VjM1LjY5NUgxNDYuNzkxVjM1LjI4NjVIMTQ3Ljc5MUMxNTAuMzM4IDM1LjI4NjUgMTUwLjc4OCAzNC43MjU2IDE1MC43ODggMzIuMTc2N1YzLjU3MDAxQzE1MC43ODggMC45Njk0MSAxNTAuMzM4IDAuNDYwMTQ3IDE0Ny43OTEgMC40NjAxNDdIMTQ2Ljc5MVYwSDE3Mi4zMTZWMTAuMDk3NEgxNzEuOTE2VjQuNjQwMjRDMTcxLjkxNiAyLjAzOTY0IDE3MS40MTcgMC42MTI2NjcgMTY4Ljg2OCAwLjYxMjY2N0wxNTUuNTQyIDAuNjIwNDIyVjE3LjI5NDNMMTY0LjEyMSAxNy4yODY1QzE2Ni42NjggMTcuMjg2NSAxNjcuMTY5IDE1LjY1NTMgMTY3LjE2OSAxMy4wNTQ3VjEyLjAzNjJIMTY3LjYxOVYyMy4wNTEzSDE2Ny4xNjlWMjIuMDgxOUMxNjcuMTY5IDE5LjQ4MTMgMTY2LjY3IDE3Ljg1MDEgMTY0LjEyMSAxNy44NTAxTDE1NS41NDIgMTcuODU3OFYzNS4wOTI2TDE2OS43NjcgMzUuMDg0OUMxNzIuMjY1IDM1LjA4NDkgMTcyLjc2MyAzMy42NTc5IDE3Mi43NjMgMzEuMDU3M1YyNS42MDAySDE3My4yMTNWMjUuNTk3NloiIGZpbGw9IiM3OTI0MkYiLz4KPHBhdGggZD0iTTguNzQwMiAyMy4yMDEyTDE1LjgzMzcgNC40MzYwMkwyMy42NzY5IDIzLjIwMTJIOC43NDI3OEg4Ljc0MDJ@TM2LjQ5MzggMzUuMjg2NUMzMy45NDc0IDM1LjI4NjUgMzMuMTk3OCAzNC42NzM5IDMyLjA5OTEgMzIuMTc2N0wxOC43NjI2IDBIMTYuOTMyNEw0Ljc0MzY1IDMyLjE3NDFDMy44OTU3NCAzNC4zMTcxIDMuMDk2OTQgMzUuMjgzOSAwLjg0NzkxIDM1LjI4MzlIMFYzNS42OTI0SDguNDQwMzNWMzUuMjgzOUg3LjQ0MjQ4QzQuODk2MTcgMzUuMjgzOSA0LjM0NTU0IDM0LjcyMyA1LjI5NDI3IDMyLjE3NDFMOC40OTIwMyAyMy44MTEzSDIzLjkyNzZMMjcuMzczNSAzMi4xNzQxQzI4LjQyMzEgMzQuNjIyMSAyOC41NzMgMzUuMjgzOSAyNi4wMjQxIDM1LjI4MzlIMjUuMDI2M1YzNS42OTI0SDM3LjA0NDRWMzUuMjgzOUgzNi40OTYzTDM2LjQ5MzggMzUuMjg2NVoiIGZpbGw9IiM3OTI0MkYiLz4KPHBhdGggZD0iTTg1LjIzMjUgMzUuMDgyM0g4MS4wNjI3VjAuNjEyNjY3SDg1LjIzMjVDOTcuMTIxMyAwLjYxMjY2NyAxMDEuOTY2IDguNDY2MTggMTAxLjk2NiAxNy44NDc1QzEwMS45NjYgMjcuMjI4OCA5Ny4xMjEzIDM1LjA4MjMgODUuMjMyNSAzNS4wODIzWk04Ny40NDUzIDBINzIuMzYxM1YwLjQ2MDE0N0g3My4zMTAxQzc1Ljg1NjQgMC40NjAxNDcgNzYuMzA2MiAwLjk2OTQxIDc2LjMwNjIgMy41NzAwMVYzMi4xNzY3Qzc2LjMwNjIgMzQuNzI1NiA3NS44NTY0IDM1LjI4NjUgNzMuMzEwMSAzNS4yODY1SDcyLjM2MTNWMzUuNjk1SDg3LjQ0NTN.kuODgyMiAzNS,14969981001,LOW
+Nove25,https://nove25.net,accessories,270,N,Y,N,04217070962,2,Shopify,info@nove25.net,04217070962,LOW
+Firenze,https://gallettishopfirenze.myshopify.com,accessories,216,Y,Y,N,05364900489,3,Shopify,info@gallettishop.com,+39 055 4931566,HIGH
+Isola Bella Gioielli,https://isolabellagioielli.com,accessories,324,Y,Y,N,02773130873,3,Shopify,customercare@isolabellagioielli.it,07-4492,HIGH
+Gioielli contemporanei a Sorrento,https://158studio.com,accessories,216,Y,Y,Y,08309691213,4,Shopify,nicolettapassarelli@158studio.com,+39 081 878 57 04,HIGH
+Marco Bicego,https://marcobicego.com,accessories,108,Y,Y,Y,02785630241,3,Shopify,customerservice.eu@marcobicego.com,+39 0445 491400,HIGH
+Scopri il Mondo di Kidult!,https://www.discoverkidult.com,accessories,216,N,Y,Y,12647620157,3,Shopify,CONGR@ULAZIONI.TORE,02-72080581,HIGH
+précieuse,https://maisondigiorgio.paris,accessories,180,N,Y,N,,1,Shopify,commande@digiorgio.fr,1738721707,LOW
+PAVOI,https://www.pavoi.com,accessories,120,Y,Y,N,,2,Shopify,info@pavoi.com,97008-7105,LOW
+LAGOS Fine Jewelry,https://www.lagos.com,accessories,12,Y,Y,Y,,3,Shopify,customercare@lagos.com,18779254305,HIGH
+SO,https://www.songmics.it,home,1000,Y,Y,Y,,4,Shopify,pr@songmicshome.it,0626/8030/1758,HIGH
+COMMERCE,https://www.virhome.com,home,147,N,Y,Y,02719550879,2,Shopify,r.spampinato@virhome.it,02719550879,LOW
+Segni Particolari Home,https://sphome.it,home,294,Y,Y,Y,04023590369,4,Shopify,info@sphome.it,04023590369,HIGH
+Cura e Decoro di Casa e Giardino,https://biastore.it,home,219,Y,Y,Y,02008510345,4,Shopify,info@biastore.it,02008510345,HIGH
+"LOW CONSUMPTION SOLAR GATE, GARAGE & PARKING AUTOMATION",https://ducati-home-automation.myshopify.com,home,300,Y,Y,Y,02849470345,4,Shopify,help@ducatihome.it,02849470345,HIGH
+Design Casa,https://tulinohome.com,home,108,Y,Y,Y,08902171217,3,Shopify,info@tulinohome.com,+39 3895439591,HIGH
+Angelica Home Stabia,https://angelicahomestabia.com,home,363,Y,Y,N,07707311218,3,Shopify,angelicahome@libero.it,07707311218,HIGH
+"Arredo Interno, Arredo Giardino e Natale",https://gelsominohome.com,home,144,Y,Y,Y,03799340710,3,Shopify,clienti@gelsominohome.com,+39 344 090 2039,HIGH
+Lintea Home Di Sebastiano D’Avanzo,https://lintea.it,home,186,Y,Y,N,08848020726,2,Shopify,servizioclienti@lintea.it,+39 3274806626,LOW
