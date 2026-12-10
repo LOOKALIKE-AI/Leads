@@ -1,25 +1,34 @@
 brand,main_domain,category,sku,Text Only Search,UX Designed,PMI,P.IVA,Score 0-4,Platform,Email,Tel,Priority
-Fashion store,https://fashion-store-free.myshopify.com,fashion,147,Y,Y,N,,2,Shopify,sale@yourcompany.com,0123 456 788,LOW
-https,https://supreme-perfect.myshopify.com,fashion,396,N,Y,Y,,3,Shopify,info@example.com,+1 (213) 555-0123,HIGH
-Fashion,https://fashion-2379.myshopify.com,fashion,36,N,Y,N,,1,Shopify,,111 123 4567,LOW
-Fashion Store,https://fashion-store-44.myshopify.com,fashion,6,N,Y,N,,1,Shopify,,,LOW
-Offerte e Sconti,https://fashion-cosmetics-shop.myshopify.com,beauty,24,Y,Y,N,01302780778,2,Shopify,f.cosmetics@hotmail.com,01302780778,LOW
-Skön Cosmetics,https://skoncosmetics.com,beauty,516,Y,Y,Y,12296350015,4,Shopify,HeaderDrawer-c@alogo-corpo-tutti-i-pro.ti,12296350015,HIGH
-Eldan Cosmetics,https://eldancosmetics.it,beauty,216,Y,Y,Y,01709310187,4,Shopify,eldancosmetics@leprestige.com,01709310187,HIGH
-Kysh Cosmetics,https://kyshcosmetics.com,beauty,180,Y,Y,Y,12495170966,3,Shopify,hello@kyshcosmetics.com,12495170966,HIGH
-INFINITY COSMETICS®,https://infinitycosmetics.it,beauty,195,N,Y,Y,14960291004,2,Shopify,info@infinitycosmetics.it,14960291004,LOW
-Sicula Cosmetics,https://siculacosmetics.com,beauty,180,Y,Y,Y,,3,Shopify,siculacosmetics.info@gmail.com,0916154793,HIGH
-Cosmetica naturale,https://www.annabcosmetics.com,beauty,144,Y,Y,N,,2,Shopify,HeaderDrawer-prodotti-per-c@egoria-tutti-i-pro.ti,1669651023,LOW
-Nicole P,https://nicolepallado.it,beauty,216,Y,Y,Y,04227540244,4,Shopify,nicolepcosmetics@outlook.it,+39 3762073788,HIGH
-NABLA,https://nablacosmetics.com,beauty,246,Y,Y,Y,12267321003,4,Shopify,info@nablacosmetics.com,+390283626903,HIGH
-Urbanic,https://www.urbanic-cosmetics.com,beauty,78,Y,Y,N,04490370402,2,Shopify,info@urbanic-cosmetics.com,2025 2024 2023 2022 2021,LOW
-HAND BAGS,https://tm-shopify018-bags.myshopify.com,accessories,36,Y,Y,Y,,3,Shopify,,2345-6789,HIGH
-Isola Bella Gioielli,https://isolabellagioielli.com,home,324,Y,Y,N,02773130873,3,Shopify,customercare@isolabellagioielli.it,07-4492,HIGH
-Amor home decor,https://amorhomedecor.myshopify.com,home,96,Y,Y,N,,2,Shopify,martinapizzarelli@hotmail.com,1724953820,LOW
-VESTA,https://vesta-home.it,home,411,N,Y,N,02013710427,2,Shopify,amministrazione@pec.vestasrl.it,02013710427,LOW
-Science Decor,https://science-decor.com,home,276,Y,Y,N,,3,Shopify,sciencedecorhome@gmail.com,1700420310,HIGH
-Abilah Home Decor,https://abilahhomedecor.com,home,96,Y,Y,N,10262151219,2,Shopify,info@abilahhomedecor.com,+39 3421010157,LOW
-rehub srl,https://rehubglass.myshopify.com,home,270,Y,Y,Y,04724510278,4,Shopify,info@rehub.glass,1748267112,HIGH
-The Cross Living,https://www.thecrossliving.com,home,360,N,Y,N,18555651529,2,Shopify,sales@thecrossdesign.com,604-689-2900,LOW
-10corsocomo,https://10corsocomo.com,home,144,Y,Y,Y,09579180150,3,Shopify,3rooms@10corsocomo.com,%20+390229002674,HIGH
-Décor Imprimé,https://decorimprime.com,home,135,N,Y,N,,1,Shopify,info@decorimprime.com,05/22/2025,LOW
+Made in Italy,https://www.gondolinaofficial.com,fashion,444,N,Y,Y,04888960277,3,Shopify,customercare@gondolinaofficial.com,04888960277,HIGH
+Harris Shoes 1913,https://us.harrisshoes.it,fashion,45,Y,Y,Y,04098090485,3,Shopify,e-commerce@calzoleriaharris.it,04098090485,HIGH
+PinUp Shoes,https://pinup.shoes,fashion,576,N,Y,Y,17566471003,3,Shopify,info@pinup.shoes,+39 351 403 8795,HIGH
+Scarpe di Lusso da Donna,https://us.identitashoes.com,fashion,360,Y,Y,N,07966160728,3,Shopify,supporto@identitashoes.it,+39 0883 955906,HIGH
+SKA Shoes,https://skashoes.com,fashion,219,Y,Y,N,05790350960,3,Shopify,servizioclienti@skashoes.com,+39 039327157,HIGH
+Kippun Haru,https://kippun-haru.com,beauty,201,Y,Y,Y,05780230289,4,Shopify,info@kippun-haru.com,00 56671407702340,HIGH
+Korff,https://www.korff.it,beauty,108,Y,Y,N,10372750967,2,Shopify,ecommerce@korff.it,+39 02 534106,LOW
+SKIN FIRST®,https://www.skinfirstcosmetics.it,beauty,426,Y,Y,Y,11241570966,4,Shopify,servizioclienti@skinfirst.it,11241570966,HIGH
+Yepoda,https://yepoda.it,beauty,99,Y,Y,N,,2,Shopify,support@yepoda.me,1745847654,LOW
+Milanesi Skincare I Natural cosmetics I Made in Italy,https://milanesiskincare.com,beauty,279,N,Y,Y,,3,Shopify,export@milanesiskincare.com,1615806181,HIGH
+Cosmetici Biologici e Naturali,https://www.lucebeauty.it,beauty,111,Y,Y,Y,15528161001,3,Shopify,info@lucebeauty.it,+39063236611,HIGH
+Kumiho,https://kumiho.it,beauty,222,Y,Y,Y,13486390969,4,Shopify,info@kumiho.it,13486390969,HIGH
+Yepoda,https://eu.yepoda.com,beauty,159,Y,Y,Y,,3,Shopify,legalnotice@yepoda.me,1525 5417 709,HIGH
+Lady Venezia Shop,https://lady-venezia-shop.myshopify.com,beauty,141,Y,Y,N,01423110806,2,Shopify,staff@ladyvenezia.com,+39 0444 240830,LOW
+Skincare BAKEL,https://www.bakel.it,beauty,75,Y,Y,Y,02060980303,3,Shopify,e-commerce@bakel.it,+39 0432 502 910,HIGH
+PK by Paskal,https://www.pkbypaskal.it,accessories,201,N,Y,Y,04783350632,3,Shopify,assistenza@pkbypaskal.it,+39 081 5567392,HIGH
+The Gardiane Boot,https://www.labottegardiane.com,accessories,315,Y,Y,N,,3,Shopify,bonjour@nf-bs.com,113 30670,HIGH
+Made in the USA,https://noblebuffalo.com,accessories,507,N,Y,Y,,3,Shopify,support@noblebuffalo.com,,HIGH
+Bella Belts,https://www.bellabelts.com,accessories,306,Y,Y,N,,3,Shopify,help@bellabelts.com,,HIGH
+Will Leather Goods,https://willleathergoods.com,accessories,1000,Y,Y,Y,18777404134,4,Shopify,info@willleathergoods.com,+1.877.467.0436,HIGH
+Elliotrhodes,https://elliotrhodes.com,accessories,150,Y,Y,Y,,3,Shopify,elliot@elliotrhodes.com,+44 207 730 4000,HIGH
+Arcade Belts EU,https://arcadebelts.eu,accessories,1000,N,Y,Y,,3,Shopify,arcadebelts@hectic.info,1614346879,HIGH
+Amish Made Belts,https://amishmadebelts.com,accessories,240,N,Y,Y,,3,Shopify,sales@amishmadebelts.com,2010-2026,HIGH
+La Boucle,https://laboucle.com,accessories,453,Y,Y,N,,3,Shopify,hello@laboucle.com,1771252383,HIGH
+lights&lamps,https://us.lightsandlamps.com,home,222,Y,Y,N,,3,Shopify,emailus@lightsandlamps.com,1754502732,HIGH
+Pooky.com,https://www.pooky.com,home,0,N,Y,N,,1,Shopify,hello@pooky.com,020 7351 3003,LOW
+Globally,https://www.jamieyoung.com,home,144,N,Y,N,,1,Shopify,salesadmin@jamieyoung.com,0309/4373/9949,LOW
+Artisan,https://couture-lamps.myshopify.com,home,72,N,Y,N,,1,Shopify,customerservice@couturelamps.com,8703335609,LOW
+Retro,https://www.homezee.com.au,home,90,Y,Y,N,,2,Shopify,hello@homezee.com.au,1756878489,LOW
+Ikari Homes,https://www.ikarihomes.com,home,588,Y,Y,N,,3,Shopify,Info@ikarihomes.com,0000000000,HIGH
+elevenpast,https://www.elevenpast.co.za,home,216,Y,Y,N,,3,Shopify,info@elevenpast.co.za,021 201 1211,HIGH
+Divinetrends,https://divinetrends.store,home,96,Y,Y,N,,2,Shopify,divinetrends1111@gmail.com,+91 9855764054,LOW
+Nkuku,https://www.nkuku.com,home,630,Y,Y,Y,,4,Shopify,hello@Nkuku.com,04614918,HIGH
