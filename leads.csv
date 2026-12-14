@@ -1,20 +1,36 @@
 brand,main_domain,category,sku,Text Only Search,UX Designed,PMI,P.IVA,Score 0-4,Platform,Email,Tel,Priority
-Wendy Trendy s.r.l.,https://www.wendytrendy.com,fashion,78,Y,Y,Y,02287390971,3,Shopify,info@wendytrendy.com,+39 3341197869,HIGH
-Luisa Trendy,https://luisa-trendy.myshopify.com,fashion,132,Y,Y,N,,2,Shopify,info@luisatrendy.com,+39 338 7029404,LOW
-Luisa Trendy,https://luisatrendy.com,fashion,132,Y,Y,N,,2,Shopify,info@luisatrendy.com,+39 338 7029404,LOW
-Trendy Boutique,https://sosotrendy.com,fashion,201,Y,Y,N,,3,Shopify,info@trendytrousseau.com,1613663150,HIGH
-Thread®,https://www.threadwallets.com,accessories,42,N,Y,N,,1,Shopify,contact@threadwallets.com,1613660378,LOW
-Testoni,https://testoni.com,accessories,192,Y,Y,Y,,3,Shopify,customerservice@testoni.com,08900941-000-02-24,HIGH
-PK by Paskal,https://www.pkbypaskal.it,accessories,201,N,Y,Y,04783350632,3,Shopify,assistenza@pkbypaskal.it,+39 081 5567392,HIGH
-AVIATOR Wallet,https://aviatorwallet.com,accessories,414,N,Y,Y,,3,Shopify,service@aviatorwallet.com,1737827196,HIGH
-END.,https://www.endclothing.com,accessories,21,Y,Y,Y,,3,Shopify,info@endclothing.com,112066392160743,HIGH
-Ofishal Leather,https://ofishal.co.nz,accessories,39,N,Y,N,,1,Shopify,Dallas@ofishal.co.nz,1775645194,LOW
-Paperwallet®,https://paperwallet.com,accessories,288,N,Y,Y,,3,Shopify,support@paperwallet.com,1705927864,HIGH
-70mph Crash,https://www.slimfoldwallet.com,accessories,42,N,Y,N,,1,Shopify,,1682989136,LOW
-ESR TECH Made Easier,https://www.esrtech.com,accessories,354,N,Y,N,,2,Shopify,affiliate@esrtech.com,2023/2022/2019,LOW
-NABLA,https://nablacosmetics.com,home,246,Y,Y,Y,12267321003,4,Shopify,info@nablacosmetics.com,+390283626903,HIGH
-Cinemuseum,https://cinemuseum.myshopify.com,home,135,Y,Y,Y,,3,Shopify,info@cinemuseum.store,07070678210000008571,HIGH
-Clara Grassi Shop,https://clara-grassi-shop.myshopify.com,home,48,Y,Y,N,03411470168,2,Shopify,info@claragrassi.com,03411470168,LOW
-Sigma Italia,https://www.sigma-italia.it,home,183,N,Y,Y,08088770154,2,Shopify,ad@tabile..ata,00001727,LOW
-A.FOR.ART.HOUSE,https://www.a4arthouse.com,home,324,Y,Y,N,,3,Shopify,info@a4arthouse.com,1763189464,HIGH
-Wallify,https://wallifystudio.com,home,153,Y,Y,N,02491670507,2,Shopify,info@wallifystudio.com,1790175374,LOW
+Still Clothing — La moda che viaggia con te,https://stillclothing.it,fashion,288,Y,Y,N,02992471207,3,Shopify,info@stillclothing.it,02992471207,HIGH
+NIŪ,https://niu-fashion-store.myshopify.com,fashion,96,N,Y,Y,02209350301,2,Shopify,customercare@niu-fashion.it,+39 0422 78 28 90,LOW
+Est clothing World,https://www.estclothing.eu,fashion,108,N,N,N,,0,Shopify,,,LOW
+Comme Toi,https://www.commetoi.it,fashion,306,N,Y,Y,06662470019,3,Shopify,customercare@commetoi.it,+39 011532075,HIGH
+Rein Love Clothing,https://reinloveclothing.com,fashion,480,Y,Y,Y,,4,Shopify,hello@reinlove.com,+47%2040%2085%2074%2010,HIGH
+edikted,https://edikted.co.uk,fashion,582,N,Y,N,,2,Shopify,hello@edikted.com,+18444419869,LOW
+Joana Women's clothing,https://www.joana.clothing,fashion,72,N,Y,N,04683310611,1,Shopify,online@joana.clothing,04683310611,LOW
+Talisman Label,https://talismanlabel.com.au,fashion,141,Y,Y,N,,2,Shopify,hello@talismanlabel.com.au,1785382328,LOW
+MONTEZEMOLO,https://www.montezemolostore.us,fashion,174,Y,Y,N,01969110970,2,Shopify,sales@montezemolostore.com,+390558969073,LOW
+Being Human Clothing,https://www.beinghumanclothing.com,fashion,1000,Y,Y,N,02241517099,3,Shopify,support@beinghumanclothing.com,02241517099,HIGH
+Rebeya,https://www.rebeyabeauty.com,beauty,87,Y,Y,Y,04158991200,3,Shopify,help@rebeyabeauty.com,04158991200,HIGH
+Beautyzon Skincare e Cosmetica Professionale d'Eccellenza,https://beautyzon.it,beauty,120,Y,Y,Y,01627390998,3,Shopify,info@beautyzon.it,+39 0143 889002,HIGH
+Cosmetici Biologici e Naturali,https://www.lucebeauty.it,beauty,111,Y,Y,Y,15528161001,3,Shopify,info@lucebeauty.it,+39063236611,HIGH
+Hair Gallery,https://www.hair-gallery.it,beauty,204,Y,Y,Y,02388740447,4,Shopify,customercare@hair-gallery.it,+39 0734 861081,HIGH
+JPMS Italia,https://jpms-it.myshopify.com,beauty,108,Y,Y,N,14095041001,2,Shopify,tempo-di-asciug@ura-ri.to,14095041001,LOW
+"Forniture per Parrucchieri, Estetica e Profumeria",https://beautyshopmary.it,beauty,453,Y,Y,Y,15007531005,4,Shopify,beautyshopmary@gmail.com,+39069951415,HIGH
+Centro Estetico Polispecialistico Beauty Space Arcore,https://beautyspacearcore.it,beauty,21,Y,Y,N,13287590965,2,Shopify,info@beautyspacearcore.it,13287590965,LOW
+NABLA,https://nablacosmetics.com,beauty,246,Y,Y,Y,12267321003,4,Shopify,info@nablacosmetics.com,+390283626903,HIGH
+Isola Bella Gioielli,https://isolabellagioielli.com,accessories,324,Y,Y,N,02773130873,3,Shopify,customercare@isolabellagioielli.it,07-4492,HIGH
+Sha.Rù Gioielli,https://sharu.it,accessories,237,N,Y,Y,04689890962,3,Shopify,info@sharu.it,00393393512648,HIGH
+MEGJewels,https://shop-megjewels.com,accessories,120,Y,Y,N,02607830904,2,Shopify,info@megjewels.it,+393288219898,LOW
+Marco Bicego,https://marcobicego.com,accessories,28,N,Y,Y,02785630241,2,Shopify,customerservice.eu@marcobicego.com,+39 0445 491400,LOW
+précieuse,https://maisondigiorgio.paris,accessories,180,N,Y,N,,1,Shopify,commande@digiorgio.fr,1738721707,LOW
+Petsoul Jewelry,https://petsoul-jewelry.myshopify.com,accessories,72,Y,Y,N,,2,Shopify,,09/09/2026,LOW
+Fine Jewelry,https://museofmyown.com,accessories,258,Y,Y,N,,3,Shopify,hello@museofmyown.com,1753883688,HIGH
+Nove25,https://nove25.net,accessories,270,N,Y,N,04217070962,2,Shopify,info@nove25.net,04217070962,LOW
+Cura e Decoro di Casa e Giardino,https://biastore.it,home,219,Y,Y,Y,02008510345,4,Shopify,info@biastore.it,02008510345,HIGH
+COMMERCE,https://www.virhome.com,home,147,N,Y,Y,02719550879,2,Shopify,r.spampinato@virhome.it,02719550879,LOW
+"LOW CONSUMPTION SOLAR GATE, GARAGE & PARKING AUTOMATION",https://ducati-home-automation.myshopify.com,home,300,Y,Y,Y,02849470345,4,Shopify,help@ducatihome.it,02849470345,HIGH
+Lintea Home Di Sebastiano D’Avanzo,https://lintea.it,home,186,Y,Y,N,08848020726,2,Shopify,servizioclienti@lintea.it,+39 3274806626,LOW
+Arredo di Design Italiano,https://tommasohome.com,home,372,Y,Y,N,04112710233,3,Shopify,info@tommasohome.com,04112710233,HIGH
+Tovagliette Artigianali Personalizzate,https://plumeriahome.myshopify.com,home,117,Y,Y,N,01945260519,2,Shopify,info@plumeriahome.com,01945260519,LOW
+"Arredo Interno, Arredo Giardino e Natale",https://gelsominohome.com,home,144,Y,Y,Y,03799340710,3,Shopify,clienti@gelsominohome.com,+39 344 090 2039,HIGH
+SO,https://www.songmics.it,home,1000,Y,Y,Y,,4,Shopify,pr@songmicshome.it,027490223,HIGH
+Camilie Home laboratorio artigianale di candele e bomboniere,https://camiliehome.myshopify.com,home,96,N,Y,N,13188410016,1,Shopify,camilie.homesweethome@gmail.com,1778863433,LOW
