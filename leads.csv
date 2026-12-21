@@ -1,26 +1,38 @@
 brand,main_domain,category,sku,Text Only Search,UX Designed,PMI,P.IVA,Score 0-4,Platform,Email,Tel,Priority
-Wendy Trendy s.r.l.,https://www.wendytrendy.com,fashion,72,Y,Y,Y,02287390971,3,Shopify,info@wendytrendy.com,+39 3341197869,HIGH
-Luisa Trendy,https://luisatrendy.com,fashion,132,Y,Y,N,,2,Shopify,info@luisatrendy.com,+39 338 7029404,LOW
-Luisa Trendy,https://luisa-trendy.myshopify.com,fashion,132,Y,Y,N,,2,Shopify,info@luisatrendy.com,+39 338 7029404,LOW
-Trendy Boutique,https://sosotrendy.com,fashion,201,Y,Y,N,,3,Shopify,info@trendytrousseau.com,1613663150,HIGH
-About Face NZ,https://www.aboutface.co.nz,beauty,216,N,Y,N,,2,Shopify,info@aboutface.co.nz,1745813506,LOW
-Harmony Castle,https://harmonycastle.it,beauty,372,N,Y,Y,13753541005,3,Shopify,info@harmonycastle.it,13753541005,HIGH
-Lebeau Perfumery,https://lebeau-perfumery.myshopify.com,beauty,72,Y,Y,N,04507750232,2,Shopify,info@lebeauperfumery.com,1614279303,LOW
-of,https://faceshop.it,beauty,72,Y,Y,N,,2,Shopify,info@faceshop.it,+39 081 19172597,LOW
-Spedizioni,https://www.londonstore.it,beauty,177,Y,Y,Y,09834181217,3,Shopify,info@londonstore.it,09834181217,HIGH
-Stanartis,https://stanartis.com,beauty,237,Y,Y,Y,09552061211,4,Shopify,c@alogo-pro.ti,09552061211,HIGH
-Eterea Cosmesi Naturale,https://etereacosmesi.it,beauty,108,Y,Y,Y,04489780611,3,Shopify,customer@etereacosmesi.it,+39 0823883389,HIGH
-Home,https://oliviero-firenze.myshopify.com,beauty,309,Y,Y,Y,02453930972,4,Shopify,shop@olivierofirenze.com,02453930972,HIGH
-PK by Paskal,https://www.pkbypaskal.it,accessories,129,N,Y,Y,04783350632,2,Shopify,assistenza@pkbypaskal.it,+39 081 5567392,LOW
-Testoni,https://testoni.com,accessories,192,Y,Y,Y,,3,Shopify,customerservice@testoni.com,08900941-000-02-24,HIGH
-Thread®,https://www.threadwallets.com,accessories,39,N,Y,N,,1,Shopify,contact@threadwallets.com,1613660378,LOW
-END.,https://www.endclothing.com,accessories,33,Y,Y,Y,,3,Shopify,info@endclothing.com,112066392160743,HIGH
-Paperwallet®,https://paperwallet.com,accessories,288,Y,Y,Y,,4,Shopify,support@paperwallet.com,1705927864,HIGH
-Kings Loot,https://for-a-kings-loot.myshopify.com,accessories,900,N,Y,Y,,3,Shopify,support@kingsloot.com,800.463.3339,HIGH
-Ridge EU,https://eu.ridge.com,accessories,180,Y,Y,Y,,3,Shopify,privacy@brandaccess.com,19550884,HIGH
-70mph Crash,https://www.slimfoldwallet.com,accessories,42,N,Y,N,,1,Shopify,,1682989136,LOW
-NABLA,https://nablacosmetics.com,home,246,Y,Y,Y,12267321003,4,Shopify,info@nablacosmetics.com,+390283626903,HIGH
-Cinemuseum,https://cinemuseum.myshopify.com,home,135,Y,Y,Y,,3,Shopify,info@cinemuseum.store,07070678210000008571,HIGH
-Clara Grassi Shop,https://clara-grassi-shop.myshopify.com,home,48,Y,Y,N,03411470168,2,Shopify,info@claragrassi.com,03411470168,LOW
-Sigma Italia,https://www.sigma-italia.it,home,183,N,Y,Y,08088770154,2,Shopify,ad@tabile..ata,00001727,LOW
-A.FOR.ART.HOUSE,https://www.a4arthouse.com,home,324,Y,Y,N,,3,Shopify,info@a4arthouse.com,1763189464,HIGH
+Still Clothing — La moda che viaggia con te,https://stillclothing.it,fashion,288,Y,Y,N,02992471207,3,Shopify,info@stillclothing.it,02992471207,HIGH
+NIŪ,https://niu-fashion-store.myshopify.com,fashion,96,N,Y,Y,02209350301,2,Shopify,customercare@niu-fashion.it,+39 0422 78 28 90,LOW
+Est clothing World,https://www.estclothing.eu,fashion,108,N,N,N,,0,Shopify,,,LOW
+Comme Toi,https://www.commetoi.it,fashion,306,N,Y,Y,06662470019,3,Shopify,customercare@commetoi.it,+39 011532075,HIGH
+Rein Love Clothing,https://reinloveclothing.com,fashion,492,Y,Y,Y,,4,Shopify,hello@reinlove.com,+47%2040%2085%2074%2010,HIGH
+Joana Women's clothing,https://www.joana.clothing,fashion,72,N,Y,N,04683310611,1,Shopify,online@joana.clothing,04683310611,LOW
+4X,https://blueskyclothingco.com,fashion,141,Y,Y,N,,2,Shopify,balfour@blueskyclothingco.com,653-9877 1453,LOW
+MONTEZEMOLO,https://www.montezemolostore.us,fashion,174,Y,Y,N,01969110970,2,Shopify,sales@montezemolostore.com,+390558969073,LOW
+Being Human Clothing,https://www.beinghumanclothing.com,fashion,1000,Y,Y,N,02241517099,3,Shopify,support@beinghumanclothing.com,02241517099,HIGH
+OBEY Clothing,https://obeyclothing.eu,fashion,462,N,Y,Y,,3,Shopify,Rsvp@subliminalprojects.com,1989 1995 1996 1998 2003,HIGH
+Beautyzon Skincare e Cosmetica Professionale d'Eccellenza,https://beautyzon.it,beauty,120,Y,Y,Y,01627390998,3,Shopify,info@beautyzon.it,+39 0143 889662,HIGH
+Cosmetici Biologici e Naturali,https://www.lucebeauty.it,beauty,111,Y,Y,Y,15528161001,3,Shopify,info@lucebeauty.it,+39063236611,HIGH
+Hair Gallery,https://www.hair-gallery.it,beauty,186,Y,Y,Y,02388740447,3,Shopify,customercare@hair-gallery.it,+39 0734 861081,HIGH
+Kippun Haru,https://kippun-haru.com,beauty,201,Y,Y,Y,05780230289,4,Shopify,info@kippun-haru.com,00 56671407702340,HIGH
+INFINITY COSMETICS®,https://infinitycosmetics.it,beauty,315,Y,Y,Y,14960291004,4,Shopify,info@infinitycosmetics.it,14960291004,HIGH
+Rebeya,https://www.rebeyabeauty.com,beauty,87,Y,Y,Y,04158991200,3,Shopify,help@rebeyabeauty.com,04158991200,HIGH
+"Forniture per Parrucchieri, Estetica e Profumeria",https://beautyshopmary.it,beauty,453,Y,Y,Y,15007531005,4,Shopify,beautyshopmary@gmail.com,+39069951415,HIGH
+Centro Estetico Polispecialistico Beauty Space Arcore,https://beautyspacearcore.it,beauty,21,Y,Y,N,13287590965,2,Shopify,info@beautyspacearcore.it,13287590965,LOW
+NABLA,https://nablacosmetics.com,beauty,246,Y,Y,Y,12267321003,4,Shopify,info@nablacosmetics.com,+390283626903,HIGH
+Scopri il Mondo di Kidult!,https://www.discoverkidult.com,accessories,228,N,Y,Y,12647620157,3,Shopify,CONGR@ULAZIONI.TORE,02-72080581,HIGH
+Isola Bella Gioielli,https://isolabellagioielli.com,accessories,324,Y,Y,N,02773130873,3,Shopify,customercare@isolabellagioielli.it,07-4492,HIGH
+Sha.Rù Gioielli,https://sharu.it,accessories,237,N,Y,Y,04689890962,3,Shopify,info@sharu.it,00393393512648,HIGH
+P.IVA 03258301203,https://vittorio-ceccoli-jewelry-design.myshopify.com,accessories,72,Y,Y,N,03258301203,2,Shopify,info@vittorioceccoli.it,+ 39 339 1734134,LOW
+Marco Bicego,https://marcobicego.com,accessories,108,N,Y,Y,02785630241,2,Shopify,customerservice.eu@marcobicego.com,+39 0445 491400,LOW
+Petsoul Jewelry,https://petsoul-jewelry.myshopify.com,accessories,72,Y,Y,N,,2,Shopify,,09/15/2026,LOW
+Nove25,https://nove25.net,accessories,270,N,Y,N,04217070962,2,Shopify,info@nove25.net,04217070962,LOW
+MARLI New York,https://marlinewyork.com,accessories,591,N,Y,N,,2,Shopify,clientexperience@marlinewyork.com,+1 (646) 370-4982,LOW
+DESMOS,https://romantico-casanova-it.myshopify.com,accessories,162,N,Y,N,01917760249,1,Shopify,info@desmos.net,+39 0423 910985,LOW
+COMMERCE,https://www.virhome.com,home,159,N,Y,Y,02719550879,2,Shopify,r.spampinato@virhome.it,02719550879,LOW
+Angelica Home Stabia,https://angelicahomestabia.com,home,363,Y,Y,N,07707311218,3,Shopify,angelicahome@libero.it,07707311218,HIGH
+Lintea Home Di Sebastiano D’Avanzo,https://lintea.it,home,186,Y,Y,N,08848020726,2,Shopify,servizioclienti@lintea.it,+39 3274806626,LOW
+"LOW CONSUMPTION SOLAR GATE, GARAGE & PARKING AUTOMATION",https://ducati-home-automation.myshopify.com,home,300,Y,Y,Y,02849470345,4,Shopify,help@ducatihome.it,02849470345,HIGH
+Cura e Decoro di Casa e Giardino,https://biastore.it,home,219,Y,Y,Y,02008510345,4,Shopify,info@biastore.it,02008510345,HIGH
+Design Casa,https://tulinohome.com,home,108,Y,Y,Y,08902171217,3,Shopify,info@tulinohome.com,+39 3895439591,HIGH
+"Arredamento, Decorazioni e Idee Regalo per la Casa",https://www.fiorideahome.it,home,288,Y,Y,Y,04293330249,4,Shopify,c@egoria-pro.to,+39 0445 941118,HIGH
+Small,https://theyamazakihome.com,home,243,Y,Y,Y,,4,Shopify,hello@theyamazakihome.com,347-529-5371,HIGH
+Muhà Diffusori e Profumatori per ambienti,https://tuttomuha.com,home,453,Y,Y,Y,02172080174,4,Shopify,ecommerce@tuttomuha.com,02172080174,HIGH
